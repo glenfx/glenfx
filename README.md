@@ -33,14 +33,6 @@ writing:     https://trevorsec.com
 languages:   English · Français
 ```
 
-I break things on purpose, then fix them properly. I run authorized bug-bounty research on HackerOne, harden networks for businesses across Cameroon, and train the next generation of security practitioners through **TechShield**.
-
-- 🔭 Currently building **[skillsync-CM](https://github.com/glenfx/skillsync-CM)** and the **[GT Blog](https://trevorsec.com/Blog.html)** platform
-- 🛡️ Documented a **CVSS 9.1 Critical** CORS + OAuth token-disclosure chain on HackerOne
-- 🎓 Final-year Network Engineering at the University of Buea
-- ✍️ I write practical security field notes at **[trevorsec.com](https://trevorsec.com)**
-- 💬 Ask me about pentesting, network hardening, wireless security, or Python tooling
-
 ---
 
 ## `$ ls ./arsenal`
